@@ -881,6 +881,30 @@ export const POSITIONS: LibraryPosition[] = [
     ],
   }),
 
+  // ───────────────────────── SUBMISSION POSITIONS ─────────────────────────
+  build({
+    key: "juji-gatame",
+    name: "Juji gatame (armbar position)",
+    aka: ["Armbar position", "Juji"],
+    side: "top",
+    family: "submission",
+    group: "Other",
+    summary:
+      "The armbar position: their arm trapped between your legs, your hips at their elbow. Reached from mount, side control, guard or the back. On top of them it's a top juji; on your back with them over you it's a bottom juji. How your legs sit (quarter, full, three-quarter, pillow or scissor, shoulder sankaku) decides how well you stop their escapes.",
+    related: ["mount", "side-control-top", "closed-guard", "low-knee-shield"],
+    control: [
+      ["key idea", "Control before the finish: keep them from stacking or turning, then separate the hands."],
+    ],
+    escapes: [
+      ["key idea", "Keep your hands connected and your elbow turning toward an escape; a straight, isolated arm is the finish."],
+    ],
+    techniques: [
+      { name: "Armbar", type: "submission", to: null, trigger: "Their hands come apart and the thumb points up" },
+      { name: "Triangle from juji gatame", type: "submission", to: null, trigger: "Three-quarter juji and they start to stack" },
+      { name: "Kimura from juji gatame", type: "submission", to: null, trigger: "Quarter juji and they turn for the hitchhiker" },
+    ],
+  }),
+
   // ───────────────────────── PINS ─────────────────────────
   build({
     key: "side-control-top",

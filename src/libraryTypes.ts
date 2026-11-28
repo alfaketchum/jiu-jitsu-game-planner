@@ -126,7 +126,7 @@ export const GROUPS: Group[] = [
   "Other",
 ];
 
-export type Family = "guard" | "pin" | "back" | "legs" | "passing";
+export type Family = "guard" | "pin" | "back" | "legs" | "passing" | "submission";
 
 export interface LibraryPosition {
   key: string;
@@ -158,6 +158,7 @@ export const ROLES_BY_FAMILY: Record<Family, { controller: string; escaper: stri
   back: { controller: "Player on the back", escaper: "Player defending" },
   legs: { controller: "Attacker", escaper: "Person whose leg is trapped" },
   passing: { controller: "Passer (top)", escaper: "Guard player (bottom)" },
+  submission: { controller: "Attacker", escaper: "Defender" },
 };
 
 type Line = [Topic, string, string?, Attire?];

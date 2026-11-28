@@ -60,6 +60,15 @@
       "sources": [],
       "backfilled": true,
       "hash": "6a81622b"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-28",
+      "summary": "Added Rob Houghton's study of 1,000 armbars",
+      "sources": [
+        "rob-houghton:1000-armbars"
+      ],
+      "hash": "f58769bd"
     }
   ],
   "half-guard-bottom": [
@@ -148,6 +157,15 @@
         "rob-houghton:world-class-guard-passing"
       ],
       "hash": "966274a0"
+    },
+    {
+      "version": 6,
+      "date": "2026-11-28",
+      "summary": "Added Rob Houghton's study of 1,000 armbars",
+      "sources": [
+        "rob-houghton:1000-armbars"
+      ],
+      "hash": "69a94892"
     }
   ],
   "deep-half": [
@@ -750,6 +768,15 @@
         "nicky-ryan:no-gi-mount-masterclass"
       ],
       "hash": "f251cba1"
+    },
+    {
+      "version": 8,
+      "date": "2026-11-28",
+      "summary": "Added Rob Houghton's study of 1,000 armbars",
+      "sources": [
+        "rob-houghton:1000-armbars"
+      ],
+      "hash": "fe2863ba"
     }
   ],
   "north-south": [
@@ -872,6 +899,17 @@
         "rob-houghton:world-class-guard-passing"
       ],
       "hash": "3f1ea1f9"
+    }
+  ],
+  "juji-gatame": [
+    {
+      "version": 1,
+      "date": "2026-11-28",
+      "summary": "Added Rob Houghton's study of 1,000 armbars",
+      "sources": [
+        "rob-houghton:1000-armbars"
+      ],
+      "hash": "bc1bb3d4"
     }
   ]
 }

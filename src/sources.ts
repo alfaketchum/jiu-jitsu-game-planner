@@ -900,6 +900,17 @@ export const SOURCES: Source[] = [
     accessed: "2026-11-28",
     status: "verified",
   },
+  {
+    id: "rob-houghton:1000-armbars",
+    practitioner: "Rob Houghton",
+    title: "I studied 1,000 armbars. Here's what works.",
+    publisher: "YouTube (Rob Houghton BJJ)",
+    url: "https://www.youtube.com/watch?v=6L0apvPqdCA",
+    kind: "video",
+    via: "Rob Houghton's armbar study of match footage on YouTube, mainly no-gi (checked against the video's captions)",
+    accessed: "2026-11-28",
+    status: "verified",
+  },
 ];
 
 const BY_ID = new Map(SOURCES.map((s) => [s.id, s]));
