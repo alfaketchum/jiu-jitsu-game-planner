@@ -633,4 +633,17 @@ export const SOURCED: SourcedInsight[] = [
     text: "Their grip is very hard to break here, so roll them first: scoop their knee or ankle to turn the foot out, which forces them over. If one leg isn't enough, collect both and reverse-shrimp under to put them on their back. Or pull your bottom foot out, post your hand and back-step to their back." },
   { position: "mount", technique: "Armbar from S-mount", role: "control", topic: "grips", source: "rob-houghton:1000-armbars", at: 1039,
     text: "S-mount is the best answer to a figure-four grip. There's no room and no face leg for them to hide the support hand, so you can move that arm to your opposite hip and expose the attacked arm. A Gordon Ryan favourite." },
+  // Adam Wardziński
+  { position: "butterfly-guard", role: "control", topic: "body position", source: "adam-wardzinski:not-smashed-butterfly", at: 36,
+    text: "Keep your top knee open, under their armpit or against the side of their ribs, with the other leg lying on the mat. Never let the knee drift to the middle of their body, where their chest and shoulder can smash it. He shows it from what he calls the lazy butterfly guard, in the gi, but says the rule holds for any butterfly setup: a grip over the shoulder or an underhook too." },
+  { position: "butterfly-guard", role: "control", topic: "key idea", source: "adam-wardzinski:not-smashed-butterfly", at: 315,
+    text: "Load their weight onto you before you sweep. Rushing straight to the sweep is the usual mistake, especially against someone with heavy hips who keeps changing angle to smash." },
+  { position: "butterfly-guard", technique: "Butterfly (hook) sweep", role: "control", topic: "grips", source: "adam-wardzinski:not-smashed-butterfly", at: 72,
+    text: "Pull their arm toward you and trap their forearm on your hip, then pull them forward and lift with the hook to load their weight." },
+  { position: "butterfly-guard", technique: "Butterfly (hook) sweep", role: "control", topic: "mistake", source: "adam-wardzinski:not-smashed-butterfly", at: 105,
+    text: "Extending your top leg to sweep. The straighter it gets, the weaker it is: they balance on top, move their hips around your knee and smash your legs together. Keep the top hook bent and stuck to their ribs." },
+  { position: "butterfly-guard", technique: "Butterfly (hook) sweep", role: "control", topic: "kuzushi", source: "adam-wardzinski:not-smashed-butterfly", at: 140,
+    text: "Sweep with the bottom leg instead. Toes on the mat, base on three points (toes, shoulder and forehead), then extend the bottom leg to lift them and come up on top." },
+  { position: "butterfly-guard", technique: "Butterfly (hook) sweep", role: "escape", topic: "pressure", source: "adam-wardzinski:not-smashed-butterfly", at: 140,
+    text: "If they straighten their top leg to sweep, find your balance on top, move your hips around their knee and smash their legs together." },
 ];

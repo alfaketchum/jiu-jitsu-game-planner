@@ -461,6 +461,15 @@
         "john-danaher:shoulder-crunch-sumi-gaeshi"
       ],
       "hash": "90a6e176"
+    },
+    {
+      "version": 6,
+      "date": "2026-11-28",
+      "summary": "Added Adam Wardziński on not getting smashed in butterfly guard (gi, lazy butterfly)",
+      "sources": [
+        "adam-wardzinski:not-smashed-butterfly"
+      ],
+      "hash": "3323734a"
     }
   ],
   "x-guard": [
