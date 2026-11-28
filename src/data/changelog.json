@@ -69,6 +69,15 @@
         "rob-houghton:1000-armbars"
       ],
       "hash": "f58769bd"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-28",
+      "summary": "Added Nicky Ryan's triangle details and the reverse triangle (no-gi, short legs)",
+      "sources": [
+        "nicky-ryan:triangles-short-guys"
+      ],
+      "hash": "e4c3559f"
     }
   ],
   "half-guard-bottom": [
@@ -848,6 +857,15 @@
         "gordon-ryan:dominate-turtle-take-back"
       ],
       "hash": "7e610e07"
+    },
+    {
+      "version": 4,
+      "date": "2026-11-28",
+      "summary": "Added Nicky Ryan's back triangle (no-gi)",
+      "sources": [
+        "nicky-ryan:triangles-short-guys"
+      ],
+      "hash": "81e8c5fa"
     }
   ],
   "turtle": [
@@ -876,6 +894,15 @@
         "gordon-ryan:dominate-turtle-take-back"
       ],
       "hash": "98745445"
+    },
+    {
+      "version": 4,
+      "date": "2026-11-28",
+      "summary": "Added Nicky Ryan's ankle sankaku from turtle (no-gi)",
+      "sources": [
+        "nicky-ryan:triangles-short-guys"
+      ],
+      "hash": "cb04a014"
     }
   ],
   "front-headlock": [

@@ -98,6 +98,7 @@ export const POSITIONS: LibraryPosition[] = [
       { name: "Hip bump sweep", type: "sweep", to: "mount", trigger: "They posture tall; you sit up and post a hand behind you" },
       { name: "Kimura", type: "submission", to: null, trigger: "They post a hand on the mat" },
       { name: "Triangle", type: "submission", to: null, trigger: "One arm in, one arm out" },
+      { name: "Reverse triangle", type: "submission", to: null, trigger: "Triangle on, but they overwrap your hip so you can't cut the angle" },
       { name: "Armbar", type: "submission", to: null, trigger: "Posture broken and an arm crosses your centerline" },
       { name: "Scissor sweep", type: "sweep", to: "mount", trigger: "Collar + sleeve, they come up on one knee", gi: "gi" },
       { name: "Arm drag to back", type: "transition", to: "back", trigger: "They reach or post a hand you can drag across" },
@@ -1043,6 +1044,7 @@ export const POSITIONS: LibraryPosition[] = [
       { name: "Rear naked choke", type: "submission", to: null, trigger: "Hand fight won, choking arm under the chin" },
       { name: "Bow and arrow choke", type: "submission", to: null, trigger: "They defend the RNC with both hands", gi: "gi" },
       { name: "Take mount", type: "transition", to: "mount", trigger: "They escape to their back on the wrong side" },
+      { name: "Back triangle", type: "submission", to: null, trigger: "Gift wrap on and their arm trapped" },
     ],
   }),
   // ───────────────────────── TURTLE ─────────────────────────
@@ -1074,6 +1076,7 @@ export const POSITIONS: LibraryPosition[] = [
       { name: "Go to front headlock", type: "transition", to: "front-headlock", trigger: "They come forward or look up" },
       { name: "Hip breakdown to first hook", type: "transition", to: "back", trigger: "Closed turtle: you can't get hooks or hands in" },
       { name: "Power half to the back", type: "transition", to: "back", trigger: "First hook in, they're broken down to a hip" },
+      { name: "Ankle sankaku", type: "submission", to: null, trigger: "Both hooks in on the turtle and a one-on-one wrist grip" },
     ],
   }),
   build({

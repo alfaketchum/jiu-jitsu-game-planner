@@ -879,6 +879,17 @@ export const SOURCES: Source[] = [
     status: "verified",
   },
   {
+    id: "nicky-ryan:triangles-short-guys",
+    practitioner: "Nicky Ryan",
+    title: "Nicky Ryan's Triangles for Short Guys | B-Team Technique",
+    publisher: "YouTube (The B-Team)",
+    url: "https://www.youtube.com/watch?v=DOjT8k4HhQU",
+    kind: "video",
+    via: "B-Team YouTube channel, no-gi, for players with short legs (checked against the video's captions)",
+    accessed: "2026-11-28",
+    status: "verified",
+  },
+  {
     id: "nicky-ryan:intro-butterfly-guard",
     practitioner: "Nicky Ryan",
     title: "An Introduction to Butterfly Guard with Nicky Ryan | B-Team Technique",
@@ -919,6 +930,10 @@ export const SOURCES: Source[] = [
     url: "https://www.youtube.com/watch?v=6L0apvPqdCA",
     kind: "video",
     via: "Rob Houghton's armbar study of match footage on YouTube, mainly no-gi (checked against the video's captions)",
+    accessed: "2026-11-28",
+    status: "verified",
+  },
+  {
     id: "adam-wardzinski:not-smashed-butterfly",
     practitioner: "Adam Wardziński",
     title: "How to NOT Get Smashed in Butterfly Guard - Adam Wardzinski",
