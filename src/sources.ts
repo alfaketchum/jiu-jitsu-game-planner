@@ -703,6 +703,17 @@ export const SOURCES: Source[] = [
     status: "verified",
   },
   {
+    id: "gordon-ryan:dominate-turtle-take-back",
+    practitioner: "Gordon Ryan",
+    title: "How to Dominate Turtle & Take the Back (Seminar)",
+    publisher: "YouTube (Gunz & Rollz)",
+    url: "https://www.youtube.com/watch?v=yzT4wc2MxHI",
+    kind: "video",
+    via: "Gunz & Rollz YouTube channel, no-gi seminar footage (checked against the video's captions)",
+    accessed: "2026-11-28",
+    status: "verified",
+  },
+  {
     id: "gordon-ryan:full-kingsway-class",
     practitioner: "Gordon Ryan",
     title: "Gordon Ryan Full Kingsway Class",

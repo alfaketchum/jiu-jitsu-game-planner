@@ -1072,6 +1072,8 @@ export const POSITIONS: LibraryPosition[] = [
       { name: "Take the back", type: "transition", to: "back", trigger: "Seatbelt in and they lift a knee or arm" },
       { name: "Clock choke", type: "submission", to: null, trigger: "Deep collar grip and they stay turtled", gi: "gi" },
       { name: "Go to front headlock", type: "transition", to: "front-headlock", trigger: "They come forward or look up" },
+      { name: "Hip breakdown to first hook", type: "transition", to: "back", trigger: "Closed turtle: you can't get hooks or hands in" },
+      { name: "Power half to the back", type: "transition", to: "back", trigger: "First hook in, they're broken down to a hip" },
     ],
   }),
   build({

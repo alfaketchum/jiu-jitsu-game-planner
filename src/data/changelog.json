@@ -839,6 +839,15 @@
       ],
       "backfilled": true,
       "hash": "aba91471"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-28",
+      "summary": "Added Gordon Ryan on back control: diagonal control, the overhook and underhook sides, and the rear naked choke hand fight (no-gi)",
+      "sources": [
+        "gordon-ryan:dominate-turtle-take-back"
+      ],
+      "hash": "7e610e07"
     }
   ],
   "turtle": [
@@ -858,6 +867,15 @@
       ],
       "backfilled": true,
       "hash": "976b07c6"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-28",
+      "summary": "Added Gordon Ryan's turtle seminar: cowboy ride, hip breakdown and power half to the back (no-gi)",
+      "sources": [
+        "gordon-ryan:dominate-turtle-take-back"
+      ],
+      "hash": "98745445"
     }
   ],
   "front-headlock": [
