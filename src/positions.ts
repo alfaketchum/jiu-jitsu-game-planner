@@ -835,6 +835,31 @@ export const POSITIONS: LibraryPosition[] = [
 
   // ───────────────────────── PASSING ─────────────────────────
   build({
+    key: "top-half",
+    name: "Half guard (top)",
+    aka: ["Half guard passing", "463 system"],
+    side: "top",
+    family: "passing",
+    group: "Passing",
+    summary:
+      "On top with one leg trapped in their half guard. John Danaher's 463 system for passing it: work toward one of four dominant positions (3/4 mount, 3/4 side, 3/4 side sit-out, 3/4 reverse side), using six skills in order (force half guard, clear the barriers, shut down their attacks, pin the head and shoulders, free your knee, free your ankle), then pass in one of three directions. Works in gi, no-gi and MMA.",
+    related: ["half-guard-bottom", "high-knee-shield", "lockdown", "deep-half", "half-butterfly", "side-control-top", "mount"],
+    control: [
+      ["key idea", "Crossface against underhook. Pin their head and shoulders before you work on the legs."],
+    ],
+    escapes: [
+      ["key idea", "Win the underhook and get on your side before they flatten you."],
+    ],
+    techniques: [
+      { name: "Knee cut from 3/4 mount", type: "pass", to: "side-control-top", trigger: "You reach 3/4 mount and they start to elbow escape", from: "top" },
+      { name: "Knee cut from square tripod", type: "pass", to: "side-control-top", trigger: "Square tripod as bait: they unlock their legs to elbow escape", from: "top" },
+      { name: "Crossface ankle extraction", type: "pass", to: "mount", trigger: "From 3/4 mount, they don't react when you sag onto their knees", from: "top" },
+      { name: "Pass from 3/4 side", type: "pass", to: "side-control-top", trigger: "You're at 3/4 side with an underhook", from: "top" },
+      { name: "Pass from 3/4 side sit-out", type: "pass", to: "side-control-top", trigger: "You're at 3/4 side without the underhook", from: "top" },
+      { name: "Pass from 3/4 reverse side", type: "pass", to: "side-control-top", trigger: "A big back step from 3/4 mount lands you facing their legs", from: "top" },
+    ],
+  }),
+  build({
     key: "headquarters",
     name: "Headquarters",
     aka: ["HQ"],

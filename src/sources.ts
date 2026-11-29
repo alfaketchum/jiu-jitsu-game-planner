@@ -17,6 +17,17 @@ export const SOURCES: Source[] = [
     status: "verified",
   },
   {
+    id: "rixty-garami:463-half-guard-passing",
+    practitioner: "Rixty Garami",
+    title: "The Science of Half Guard Passing: The 463 System",
+    publisher: "YouTube (Rixty Garami)",
+    url: "https://www.youtube.com/watch?v=QK7dsWbMKbY",
+    kind: "video",
+    via: "Rixty Garami's YouTube breakdown of John Danaher's 463 half guard passing system (Go Further Faster), gi and no-gi (checked against the video's captions)",
+    accessed: "2026-11-29",
+    status: "verified",
+  },
+  {
     id: "jozef-chen:tripod-passing",
     practitioner: "Jozef Chen",
     title: "Jozef Chen Tripod Passing Review: 12 Details, Real Matches",

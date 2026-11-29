@@ -32,7 +32,6 @@ export const LIBRARY: LibraryPosition[] = POSITIONS.map((p) => ({
 
 /** Positions techniques can land in that don't have a full write-up yet. */
 export const DESTINATIONS: Record<string, { name: string; side: Side }> = {
-  "top-half": { name: "Half guard (top)", side: "top" },
   "knee-on-belly": { name: "Knee on belly", side: "top" },
   "top-guard": { name: "Passing (top, in their guard)", side: "top" },
 };

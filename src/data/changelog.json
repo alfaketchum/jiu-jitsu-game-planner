@@ -119,6 +119,15 @@
       ],
       "backfilled": true,
       "hash": "32c25d7d"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-29",
+      "summary": "Added passing tips from Danaher's 463 half guard system (Rixty Garami)",
+      "sources": [
+        "rixty-garami:463-half-guard-passing"
+      ],
+      "hash": "fb2edadc"
     }
   ],
   "low-knee-shield": [
@@ -187,6 +196,15 @@
       ],
       "backfilled": true,
       "hash": "37bc5f07"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-29",
+      "summary": "Added passing tips from Danaher's 463 half guard system (Rixty Garami)",
+      "sources": [
+        "rixty-garami:463-half-guard-passing"
+      ],
+      "hash": "208d339a"
     }
   ],
   "half-butterfly": [
@@ -208,6 +226,15 @@
       ],
       "backfilled": true,
       "hash": "f1a5621b"
+    },
+    {
+      "version": 3,
+      "date": "2026-11-29",
+      "summary": "Added passing tips from Danaher's 463 half guard system (Rixty Garami)",
+      "sources": [
+        "rixty-garami:463-half-guard-passing"
+      ],
+      "hash": "7e152f63"
     }
   ],
   "lockdown": [
@@ -220,6 +247,15 @@
       ],
       "backfilled": true,
       "hash": "fceb1902"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-29",
+      "summary": "Added passing tips from Danaher's 463 half guard system (Rixty Garami)",
+      "sources": [
+        "rixty-garami:463-half-guard-passing"
+      ],
+      "hash": "db01e602"
     }
   ],
   "reverse-half": [
@@ -973,6 +1009,17 @@
         "rob-houghton:1000-armbars"
       ],
       "hash": "bc1bb3d4"
+    }
+  ],
+  "top-half": [
+    {
+      "version": 1,
+      "date": "2026-11-29",
+      "summary": "New page: John Danaher's 463 half guard passing system, from Rixty Garami's breakdown",
+      "sources": [
+        "rixty-garami:463-half-guard-passing"
+      ],
+      "hash": "afadc6e7"
     }
   ]
 }
