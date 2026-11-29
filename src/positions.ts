@@ -282,14 +282,14 @@ export const POSITIONS: LibraryPosition[] = [
   }),
   build({
     key: "reverse-half",
-    name: "Reverse half guard",
+    name: "Reverse half (bottom)",
     parent: "half-guard-bottom",
     side: "bottom",
     family: "guard",
     group: "Half guard",
     summary:
-      "You've turned to face their feet while keeping their leg trapped, often while they pass. It's mainly a transition: into leg entanglements, behind the leg, or back to regular half. (The name is also used for the top variant where the passer faces the feet.)",
-    related: ["half-guard-bottom", "ashi-garami"],
+      "You've turned to face their feet while keeping their leg trapped, often while they pass. It's mainly a transition: into leg entanglements, behind the leg, or back to regular half. Not the top position of the same name, where the passer backsteps to face your legs: that's Reverse half guard.",
+    related: ["half-guard-bottom", "ashi-garami", "reverse-half-top"],
     control: [
       ["key idea", "Treat it as a doorway, not a home: go to the legs or come up behind the leg."],
       ["grips", "Hug the trapped leg tight; it's your only connection."],
@@ -842,7 +842,7 @@ export const POSITIONS: LibraryPosition[] = [
     family: "passing",
     group: "Passing",
     summary:
-      "On top with one leg trapped in their half guard. John Danaher's 463 system for passing it: work toward one of four dominant positions (3/4 mount, 3/4 side, 3/4 side sit-out, 3/4 reverse side), using six skills in order (force half guard, clear the barriers, shut down their attacks, pin the head and shoulders, free your knee, free your ankle), then pass in one of three directions. Works in gi, no-gi and MMA.",
+      "On top with one leg trapped in their half guard. John Danaher's 463 system for passing it: work toward one of four dominant positions (3/4 mount, 3/4 side, and two with their own pages: switch base half guard, his 3/4 side sit-out, and reverse half guard, his 3/4 reverse side), using six skills in order (force half guard, clear the barriers, shut down their attacks, pin the head and shoulders, free your knee, free your ankle), then pass in one of three directions. Works in gi, no-gi and MMA.",
     related: ["half-guard-bottom", "high-knee-shield", "lockdown", "deep-half", "half-butterfly", "side-control-top", "mount"],
     control: [
       ["key idea", "Crossface against underhook. Pin their head and shoulders before you work on the legs."],
@@ -855,8 +855,64 @@ export const POSITIONS: LibraryPosition[] = [
       { name: "Knee cut from square tripod", type: "pass", to: "side-control-top", trigger: "Square tripod as bait: they unlock their legs to elbow escape", from: "top" },
       { name: "Crossface ankle extraction", type: "pass", to: "mount", trigger: "From 3/4 mount, they don't react when you sag onto their knees", from: "top" },
       { name: "Pass from 3/4 side", type: "pass", to: "side-control-top", trigger: "You're at 3/4 side with an underhook", from: "top" },
-      { name: "Pass from 3/4 side sit-out", type: "pass", to: "side-control-top", trigger: "You're at 3/4 side without the underhook", from: "top" },
-      { name: "Pass from 3/4 reverse side", type: "pass", to: "side-control-top", trigger: "A big back step from 3/4 mount lands you facing their legs", from: "top" },
+      { name: "Switch base", type: "transition", to: "switch-base-half", trigger: "You can't get the underhook for the 3/4 side pass, so you sit through", from: "top" },
+      { name: "Backstep to reverse half guard", type: "transition", to: "reverse-half-top", trigger: "You take a big back step from 3/4 mount", from: "top" },
+    ],
+  }),
+  build({
+    key: "switch-base-half",
+    name: "Switch base half guard",
+    aka: ["3/4 side sit-out", "Hip-switch half guard"],
+    parent: "top-half",
+    side: "top",
+    family: "passing",
+    group: "Passing",
+    summary:
+      "On top in their half guard, you've switched your hips: sat through so your hips turn toward their legs while your chest stays on them, usually pinned with a reverse crossface or a reverse underhook. Danaher calls it 3/4 side sit-out in his 463 system. Not the same as reverse half guard, where you backstep and face their legs.",
+    related: ["top-half", "reverse-half-top", "half-guard-bottom", "side-control-top"],
+    control: [
+      ["grips", "Reverse crossface: your arm across their neck from the head side, deep enough to reach their far shoulder. It pins their head so they can't turn in to you."],
+      ["grips", "Reverse underhook: underhook their near arm with your hips switched. It takes their underhook away so they can't come up on their side."],
+      ["pressure", "Hips low, chest heavy. Your weight goes on them, not the mat."],
+      ["key idea", "Use it to free your trapped leg: with their upper body pinned, push their knee with your free foot and pull the trapped foot out."],
+      ["mistake", "Sitting through with no upper-body grip. They turn in, get the underhook and come up."],
+    ],
+    escapes: [
+      ["key idea", "Get your underhook back before they settle the reverse grips."],
+      ["body position", "Turn in to them onto your side. Flat on your back is where they want you."],
+      ["mistake", "Letting go of the leg lock to push their head. The foot comes out and they pass."],
+    ],
+    techniques: [
+      { name: "Pass from 3/4 side sit-out", type: "pass", to: "side-control-top", trigger: "You have a crossface and can post on their knee", from: "top" },
+      { name: "Knee drive to 3/4 mount", type: "transition", to: "top-half", trigger: "You drive your knee across their hips instead of passing to the side", from: "top" },
+      { name: "Backstep to reverse half guard", type: "transition", to: "reverse-half-top", trigger: "They turn into you and block the sit-out pass", from: "top" },
+    ],
+  }),
+  build({
+    key: "reverse-half-top",
+    name: "Reverse half guard",
+    aka: ["3/4 reverse side", "Backstep half guard"],
+    parent: "top-half",
+    side: "top",
+    family: "passing",
+    group: "Passing",
+    summary:
+      "On top in their half guard, you've backstepped so you face their legs with your back toward their head, your leg still trapped. You get here with a big back step from top half guard, or by diving over a leg. Danaher calls it 3/4 reverse side, the least common of his four positions. Not the same as switch base half guard, where your chest still faces their head.",
+    related: ["top-half", "switch-base-half", "reverse-half", "side-control-top"],
+    control: [
+      ["key idea", "Use the new angle to free the trapped foot, then swap your feet back to side control."],
+      ["body position", "Keep your weight on them; floating gives them room to turn and follow you."],
+      ["grips", "Control their far hip or knee so they can't turn toward you."],
+      ["mistake", "Staying here too long with your back to their upper body. They come up and take your back."],
+    ],
+    escapes: [
+      ["body position", "Get on your side and turn toward their legs, keeping the trapped leg locked tight. That's reverse half (bottom)."],
+      ["key idea", "Their back is to your head. If they float, come up on your knees and go behind them."],
+      ["mistake", "Loosening your leg lock. Once the foot is out they swap to side control."],
+    ],
+    techniques: [
+      { name: "Pass from 3/4 reverse side", type: "pass", to: "side-control-top", trigger: "Scapular crossface or ear on their chest, and you shrimp the foot free", from: "top" },
+      { name: "Swap back to half guard (top)", type: "transition", to: "top-half", trigger: "They turn toward your legs and block the pass", from: "top" },
     ],
   }),
   build({

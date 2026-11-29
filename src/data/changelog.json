@@ -266,6 +266,13 @@
       "sources": [],
       "backfilled": true,
       "hash": "ec80188f"
+    },
+    {
+      "version": 2,
+      "date": "2026-11-29",
+      "summary": "Renamed to Reverse half (bottom) so reverse half guard means the top backstep position",
+      "sources": [],
+      "hash": "5408898e"
     }
   ],
   "inverted-half": [
@@ -1019,7 +1026,29 @@
       "sources": [
         "rixty-garami:463-half-guard-passing"
       ],
-      "hash": "afadc6e7"
+      "hash": "b552a563"
+    }
+  ],
+  "switch-base-half": [
+    {
+      "version": 1,
+      "date": "2026-11-29",
+      "summary": "New page: switch base half guard (Danaher's 3/4 side sit-out), with reverse crossface and reverse underhook",
+      "sources": [
+        "rixty-garami:463-half-guard-passing"
+      ],
+      "hash": "6f371acd"
+    }
+  ],
+  "reverse-half-top": [
+    {
+      "version": 1,
+      "date": "2026-11-29",
+      "summary": "New page: reverse half guard on top, the backstep (Danaher's 3/4 reverse side)",
+      "sources": [
+        "rixty-garami:463-half-guard-passing"
+      ],
+      "hash": "5607b025"
     }
   ]
 }
