@@ -648,6 +648,7 @@ export const POSITIONS: LibraryPosition[] = [
       { name: "Shoulder crunch sumi", type: "sweep", to: "top-guard", trigger: "Two-on-one on an arm, and you can get under it as you elevate them" },
       { name: "Body lock bait sweep", type: "sweep", to: "top-half", trigger: "They stall at a distance; open your elbows and let them shoot a body lock" },
       { name: "Double-leg wrestle up", type: "takedown", to: "top-guard", trigger: "They stand bent over in a staggered stance" },
+      { name: "Tripod pass", type: "pass", to: "side-control-top", trigger: "Passer: you charge through to an underhook with your head on the other side and pin their shoulders flat", from: "top" },
     ],
   }),
 

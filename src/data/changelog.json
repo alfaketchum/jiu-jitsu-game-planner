@@ -479,6 +479,15 @@
         "adam-wardzinski:not-smashed-butterfly"
       ],
       "hash": "3323734a"
+    },
+    {
+      "version": 7,
+      "date": "2026-11-29",
+      "summary": "Added Brian Glick's tripod pass finishing details",
+      "sources": [
+        "brian-glick:tripod-pass-finishing"
+      ],
+      "hash": "fd169437"
     }
   ],
   "x-guard": [

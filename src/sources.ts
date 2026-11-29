@@ -6,6 +6,17 @@ import type { Source } from "./libraryTypes";
  */
 export const SOURCES: Source[] = [
   {
+    id: "brian-glick:tripod-pass-finishing",
+    practitioner: "Brian Glick",
+    title: "Tripod Pass Finishing Details",
+    publisher: "YouTube (Brian Glick)",
+    url: "https://www.youtube.com/watch?v=vLTB7YDavew",
+    kind: "video",
+    via: "Brian Glick's YouTube channel, against a seated guard player (checked against the video's captions)",
+    accessed: "2026-11-29",
+    status: "verified",
+  },
+  {
     id: "jozef-chen:tripod-passing",
     practitioner: "Jozef Chen",
     title: "Jozef Chen Tripod Passing Review: 12 Details, Real Matches",
