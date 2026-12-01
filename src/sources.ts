@@ -28,6 +28,17 @@ export const SOURCES: Source[] = [
     status: "verified",
   },
   {
+    id: "tainan-dalpra:longstep-rdlr-lasso",
+    practitioner: "Tainan Dalpra",
+    title: "Longstep from the Reverse De La with Lasso (Longstep Masterclass)",
+    publisher: "YouTube (Art of Jiu Jitsu)",
+    url: "https://www.youtube.com/watch?v=J4-8hsjP8es",
+    kind: "video",
+    via: "Art of Jiu Jitsu's YouTube channel, gi, free class from his Longstep Masterclass (checked against the video's captions)",
+    accessed: "2026-12-01",
+    status: "verified",
+  },
+  {
     id: "jozef-chen:tripod-passing",
     practitioner: "Jozef Chen",
     title: "Jozef Chen Tripod Passing Review: 12 Details, Real Matches",

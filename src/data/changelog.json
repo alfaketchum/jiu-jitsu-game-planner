@@ -321,6 +321,15 @@
         "andrew-wiltse:smash-lasso-guard"
       ],
       "hash": "1cd30641"
+    },
+    {
+      "version": 4,
+      "date": "2026-12-01",
+      "summary": "Added Tainan Dalpra's long step pass against the lasso and shallow lasso",
+      "sources": [
+        "tainan-dalpra:longstep-rdlr-lasso"
+      ],
+      "hash": "f393adea"
     }
   ],
   "spider-shin-to-shin": [
